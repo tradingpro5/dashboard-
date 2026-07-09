@@ -1,0 +1,2 @@
+# dashboard-
+journal de traiding 
